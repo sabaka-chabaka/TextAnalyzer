@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Comfortaa', sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100vh;
+    background-image: radial-gradient(at 86% 45%, hsla(22, 70%, 77%, 1) 0px, transparent 50%),
+    radial-gradient(at 21% 96%, hsla(294, 82%, 79%, 1) 0px, transparent 50%),
+    radial-gradient(at 16% 5%, hsla(193, 63%, 69%, 1) 0px, transparent 50%),
+    radial-gradient(at 94% 56%, hsla(352, 76%, 61%, 1) 0px, transparent 50%),
+    radial-gradient(at 66% 76%, hsla(160, 73%, 62%, 1) 0px, transparent 50%),
+    radial-gradient(at 7% 2%, hsla(32, 97%, 73%, 1) 0px, transparent 50%),
+    radial-gradient(at 49% 76%, hsla(59, 86%, 79%, 1) 0px, transparent 50%);
+}
+
+.container {
+    width: 700px;
+    min-height: 400px;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.main-content {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+/* Общие настройки контейнера */
+.container {
+    width: 700px; /* Немного увеличил ширину для удобства */
+    min-height: 400px;
+    background-color: #fff;
+    border-radius: 20px; /* Сделал углы мягче */
+    padding: 30px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+/* Обертка для разделения на лево/право */
+.main-content {
+    display: flex;
+    gap: 25px; /* Расстояние между текстом и статами */
+    align-items: flex-start;
+}
+
+textarea {
+    flex: 1; /* Занимает всё доступное место слева */
+    height: 250px;
+    padding: 15px;
+    border: 2px solid #f0f0f0;
+    border-radius: 12px;
+    outline: none;
+    resize: none;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+textarea:focus {
+    border-color: hsla(193, 63%, 69%, 1);
+}
+
+.stats {
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.stats p {
+    font-size: 14px;
+    line-height: 1.4;
+    color: #555;
+    margin: 0;
+}
+
+span {
+    color: #ff4757;
+    font-weight: 700;
+    display: block;
+    font-size: 18px;
+}
